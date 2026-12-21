@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WaveKit//WSL 2027 Championship Tour//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 WSL Championship Tour
+X-WR-CALDESC:2027 World Surf League Championship Tour — all 13 events
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:wsl-2027-ct-01@wavekit
+SUMMARY:CT1 – Bells Beach
+LOCATION:Bells Beach\, Victoria\, Australia
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270405
+DESCRIPTION:2027 WSL Championship Tour — Event 01\nhttps://www.worldsurfleague.com/events/2027/ct
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-ct-02@wavekit
+SUMMARY:CT2 – Margaret River
+LOCATION:Margaret River\, Western Australia\, Australia
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270420
+DESCRIPTION:2027 WSL Championship Tour — Event 02\nhttps://www.worldsurfleague.com/events/2027/ct
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-ct-03@wavekit
+SUMMARY:CT3 – Snapper Rocks
+LOCATION:Snapper Rocks\, Gold Coast\, Queensland\, Australia
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270505
+DESCRIPTION:2027 WSL Championship Tour — Event 03\nhttps://www.worldsurfleague.com/events/2027/ct
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-ct-04@wavekit
+SUMMARY:CT4 – Raglan
+LOCATION:Raglan\, New Zealand
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270519
+DESCRIPTION:2027 WSL Championship Tour — Event 04\nhttps://www.worldsurfleague.com/events/2027/ct
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-ct-05@wavekit
+SUMMARY:CT5 – Punta Roca
+LOCATION:Punta Roca\, La Libertad\, El Salvador
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270614
+DESCRIPTION:2027 WSL Championship Tour — Event 05\nhttps://www.worldsurfleague.com/events/2027/ct
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-ct-06@wavekit
+SUMMARY:CT6 – Saquarema
+LOCATION:Saquarema\, Rio de Janeiro\, Brazil
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270627
+DESCRIPTION:2027 WSL Championship Tour — Event 06\nhttps://www.worldsurfleague.com/events/2027/ct
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-ct-07@wavekit
+SUMMARY:CT7 – Cloudbreak
+LOCATION:Cloudbreak\, Fiji
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270821
+DESCRIPTION:2027 WSL Championship Tour — Event 07\nhttps://www.worldsurfleague.com/events/2027/ct
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-ct-08@wavekit
+SUMMARY:CT8 – Teahupo'o
+LOCATION:Teahupo'o\, Tahiti\, French Polynesia
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270906
+DESCRIPTION:2027 WSL Championship Tour — Event 08\nhttps://www.worldsurfleague.com/events/2027/ct
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-ct-09@wavekit
+SUMMARY:CT9 – São Sebastião
+LOCATION:São Sebastião\, São Paulo\, Brazil
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270919
+DESCRIPTION:2027 WSL Championship Tour — Event 09\nhttps://www.worldsurfleague.com/events/2027/ct
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-ct-10@wavekit
+SUMMARY:CT10 – Cloud 9
+LOCATION:Cloud 9\, Siargao Island\, Philippines
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271011
+DESCRIPTION:2027 WSL Championship Tour — Event 10\nhttps://www.worldsurfleague.com/events/2027/ct
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-ct-11@wavekit
+SUMMARY:CT11 – Supertubos
+LOCATION:Supertubos\, Peniche\, Portugal
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271101
+DESCRIPTION:2027 WSL Championship Tour — Event 11\nhttps://www.worldsurfleague.com/events/2027/ct
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-ct-12@wavekit
+SUMMARY:CT12 – Surf Abu Dhabi
+LOCATION:Abu Dhabi\, UAE
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271115
+DESCRIPTION:2027 WSL Championship Tour — Event 12\nhttps://www.worldsurfleague.com/events/2027/ct
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-2027-ct-13@wavekit
+SUMMARY:CT13 – Banzai Pipeline
+LOCATION:Banzai Pipeline\, Hawai'i\, USA
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271221
+DESCRIPTION:2027 WSL Championship Tour — Event 13\nhttps://www.worldsurfleague.com/events/2027/ct
+END:VEVENT
+END:VCALENDAR
