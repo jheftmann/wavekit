@@ -8,7 +8,7 @@ Accumulated decisions and context from past sessions.
 
 - Renamed from SurflineFavorites → WaveKit (2025-01-22)
 - `docs/` is the GitHub Pages root (`website/` folder was deleted — it was vestigial, only held old ZIPs)
-- WSL 2026 CT calendar subscription added to `docs/` as a standalone sub-project; hosted at `jheftmann.github.io/wavekit/wsl-2026-ct.ics`
+- WSL 2027 CT calendar subscription added to `docs/` as a standalone sub-project; hosted at `jheftmann.github.io/wavekit/wsl-2027-ct.ics`
 - Calendar section added to top of `docs/index.html` above the WaveKit app section
 - Surfline API used without an official key (reverse-engineered endpoints from surfline.com)
 - Location permission uses a debug `.app` bundle (`bundle-debug.sh`) because `swift run` doesn't support entitlements

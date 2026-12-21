@@ -101,7 +101,7 @@ When shipping a new version:
 | `bundle-debug.sh` | Builds debug `.app` with entitlements |
 | `docs/index.html` | Website homepage (GitHub Pages) |
 | `docs/terms.html` | Terms of Use page |
-| `docs/wsl-2026-ct.ics` | WSL 2026 CT calendar subscription |
+| `docs/wsl-2027-ct.ics` | WSL 2027 CT calendar subscription |
 | `WaveKit/Services/CalendarManager.swift` | EventKit calendar sync |
 | `WaveKit/Services/ICSGenerator.swift` | ICS content generator (RFC 5545) |
 | `README.md` | Public-facing docs + changelog |
